@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hey, I'm Anas Midoul 👋
 
-<!--
-**anasmidoul/anasmidoul** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**17 y/o full-stack developer & AI builder from Barcelona, Spain 🇪🇸**  
+Building software, AI products, and useful systems.
 
-Here are some ideas to get you started:
+[Twitter](https://x.com/anasmldev) · [Email](mailto:anaaas.dev@gmail.com) · [LinkedIn](https://www.linkedin.com/in/midoulanas/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About me
+
+I'm a full-stack developer and builder interested in the space where software, AI, product, and design overlap.
+
+I started by tinkering with Windows 7, then moved into websites and began building for small businesses. At 15, I co-founded Llamalo, an AI phone-agent startup for ecommerce, where I led product, design, and a small team.
+
+Now I’m focused on shipping full-stack projects, experimenting with AI, and exploring open source. I’m looking for a startup where I can work closely with a good team, take ideas seriously, and help turn them into products people actually use.
+
+[![My Skills](https://skillicons.dev/icons?i=ts,tailwind,expo,postgres,git,linux,nextjs,js,sqlite,vercel,react,astro,supabase,bash,github,html,reactnative,css,md,cloudflare,py,c&perline=11)](https://skillicons.dev)
