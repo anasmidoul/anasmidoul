@@ -3,7 +3,7 @@
 **17 y/o full-stack developer & AI builder from Barcelona, Spain 🇪🇸**  
 Building software, AI products, and useful systems.
 
-[Twitter](https://x.com/anasmldev) · [Email](mailto:anaaas.dev@gmail.com) · [LinkedIn](https://www.linkedin.com/in/midoulanas/)
+[X](https://x.com/anasmldev) · [Email](mailto:anaaas.dev@gmail.com) · [Portfolio](https://www.linkedin.com/in/midoulanas/)
 
 ## About me
 
