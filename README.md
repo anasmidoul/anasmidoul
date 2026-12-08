@@ -13,4 +13,6 @@ I started by tinkering with Windows 7, then moved into websites and began buildi
 
 Now I’m focused on shipping full-stack projects, experimenting with AI, and exploring open source. I’m looking for a startup where I can work closely with a good team, take ideas seriously, and help turn them into products people actually use.
 
-[![My Skills](https://skillicons.dev/icons?i=ts,tailwind,expo,postgres,git,linux,nextjs,js,sqlite,vercel,react,astro,supabase,bash,github,html,reactnative,css,md,cloudflare,py,c&perline=11)](https://skillicons.dev)
+## My Skills
+
+[![My Skills](https://skillicons.dev/icons?i=ts,tailwind,postgres,git,linux,nextjs,js,sqlite,vercel,react,astro,supabase,bash,github,html,css,md,cloudflare,py,c&perline=10)](https://skillicons.dev)
