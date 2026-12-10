@@ -15,4 +15,4 @@ Now I’m focused on shipping full-stack projects, experimenting with AI, and ex
 
 ## My Skills
 
-[![My Skills](https://skillicons.dev/icons?i=ts,tailwind,postgres,git,linux,nextjs,js,sqlite,vercel,react,astro,supabase,bash,github,html,css,md,cloudflare,py,c&perline=10)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=ts,js,react,nextjs,astro,tailwind,html,css,md,py,c,fastapi,django,postgres,supabase,sqlite,bash,linux,git,github,vercel,cloudflare&perline=11)](https://skillicons.dev)
